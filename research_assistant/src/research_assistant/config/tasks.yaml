@@ -1,0 +1,72 @@
+market_research_task:
+  description: >
+    Analyze the organization’s industry, geography, and competitive landscape.
+    Identify key market trends, customer needs, opportunities, and threats.
+  expected_output: >
+    Market trends summary, opportunity–threat matrix, and confidence scores.
+  agent: market_research_agent
+
+insight_synthesis_task:
+  description: >
+    Synthesize market research into prioritized insights.
+    Highlight what has changed compared to previous assumptions
+    and flag high-risk uncertainties.
+  expected_output: >
+    Top strategic insights, change-detection summary, and assumptions list.
+  agent: insight_synthesis_agent
+
+strategy_update_task:
+  description: >
+    Update the organizational strategy based on synthesized insights.
+    Recommend initiatives to start, stop, or continue.
+  expected_output: >
+    Updated strategy document with Start/Stop/Continue decisions.
+  agent: strategy_update_agent
+
+goal_optimization_task:
+  description: >
+    Optimize the updated strategy to best achieve organizational goals
+    under constraints such as time, budget, and team capacity.
+  expected_output: >
+    Ranked initiatives, KPI mapping, and trade-off explanations.
+  agent: goal_optimization_agent
+
+requirements_task:
+  description: >
+    Translate the optimized strategy into clear functional and non-functional
+    requirements, including constraints and success criteria.
+  expected_output: >
+    Detailed requirements specification.
+  agent: requirement_analyst_agent
+
+task_breakdown_task:
+  description: >
+    Break down requirements into executable engineering tasks.
+    Estimate effort, identify dependencies, and classify task types.
+  expected_output: >
+    Task list with effort estimates and dependency graph.
+  agent: task_breakdown_agent
+
+architecture_task:
+  description: >
+    Design the system architecture and recommend the optimal technology stack.
+    Justify key design decisions and avoid unnecessary complexity.
+  expected_output: >
+    Architecture design and tech stack recommendation.
+  agent: tech_architect_agent
+
+timeline_risk_task:
+  description: >
+    Create a realistic execution timeline.
+    Identify technical, business, and operational risks with mitigation strategies.
+  expected_output: >
+    Execution roadmap and risk register.
+  agent: timeline_risk_agent
+
+executive_review_task:
+  description: >
+    Review the complete strategy and execution plan.
+    Validate feasibility, remove over-engineering, and approve or request revisions.
+  expected_output: >
+    Executive summary, approved plan, and flagged risks.
+  agent: executive_review_agent
